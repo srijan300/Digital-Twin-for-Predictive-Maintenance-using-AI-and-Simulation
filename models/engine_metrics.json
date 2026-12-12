@@ -1,0 +1,52 @@
+{
+  "dataset": "NASA C-MAPSS FD001",
+  "train_rows": 20631,
+  "test_rows": 13096,
+  "test_engines": 100,
+  "n_features": 18,
+  "feature_cols": [
+    "cycle",
+    "op_setting_1",
+    "op_setting_2",
+    "sensor_2",
+    "sensor_3",
+    "sensor_4",
+    "sensor_6",
+    "sensor_7",
+    "sensor_8",
+    "sensor_9",
+    "sensor_11",
+    "sensor_12",
+    "sensor_13",
+    "sensor_14",
+    "sensor_15",
+    "sensor_17",
+    "sensor_20",
+    "sensor_21"
+  ],
+  "seq_len": 30,
+  "fd001_last_cycle": {
+    "random_forest": {
+      "rmse": 26.70606608108648,
+      "mae": 19.98985815552953,
+      "r2": 0.5869902594108103
+    },
+    "lstm": {
+      "rmse": 25.15638375715463,
+      "mae": 17.5990793132782,
+      "r2": 0.633531307901168
+    }
+  },
+  "fd001_all_cycles": {
+    "random_forest": {
+      "rmse": 41.408733579570445,
+      "mae": 31.491743945823444,
+      "r2": 0.5070466252391324
+    },
+    "lstm": {
+      "rmse": 38.86440961335099,
+      "mae": 28.83762233860531,
+      "r2": 0.5657637288427901
+    }
+  }
+}

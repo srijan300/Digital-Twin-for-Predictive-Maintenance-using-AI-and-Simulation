@@ -14,3 +14,6 @@ ENV/
 
 # Streamlit
 .streamlit/
+
+# Raw downloaded archives (reproducible via src/download_data.py)
+dataset/raw/
